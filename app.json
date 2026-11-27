@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "PTV WG",
+    "slug": "wageslip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "host": "example.com",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "none",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos.",
+          "savePhotosPermission": "Allow $(PRODUCT_NAME) to save photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      "expo-localization",
+      "expo-document-picker"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "your.bundle.identifier",
+      "permissions": {
+        "NSFileSharingEnabled": true
+      },
+      "usesIcloudStorage": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "useNextNotificationsApi": true,
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "notification": {
+        "channels": [
+          {
+            "name": "Download Progress",
+            "sound": false,
+            "vibrate": false
+          }
+        ]
+      },
+      "package": "com.example.myapp"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png",
+      "config": {
+        "firebase": {
+          "storageBucket": "YOUR_STORAGE_BUCKET_URL"
+        }
+      }
+    }
+  }
+}
